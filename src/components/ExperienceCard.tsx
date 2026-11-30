@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Experience } from "@/types/experience";
+import FavoriteButton from "@/components/FavoriteButton";
 
 interface ExperienceCardProps {
   experience: Experience;
@@ -38,15 +39,12 @@ const ExperienceCard = ({
         </div>
       </div>
     </Link>
-    <button
-      aria-label={isFavorite ? "Quitar de favoritos" : "Añadir a favoritos"}
-      aria-pressed={isFavorite}
-      className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 shadow"
-      onClick={() => onToggleFavorite(experience.id)}
-      type="button"
-    >
-      {isFavorite ? "❤️" : "🤍"}
-    </button>
+    <div className="absolute right-3 top-3">
+      <FavoriteButton
+        isFavorite={isFavorite}
+        onToggle={() => onToggleFavorite(experience.id)}
+      />
+    </div>
   </article>
 );
 
