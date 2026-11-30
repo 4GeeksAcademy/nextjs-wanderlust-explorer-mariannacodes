@@ -44,3 +44,31 @@ Antes de construir los componentes, analicé estas interfaces reales de descubri
 - Next.js (App Router) + React + TypeScript
 - Tailwind CSS
 - Estado: `useState`, Context nativo de React y query params de la URL (sin librerías externas)
+
+
+## ✨ Funcionalidades
+
+- 🔍 **Búsqueda por título** con regex case-insensitive (`new RegExp(term, "i")`), escapando caracteres especiales.
+- 🏷️ **Filtros de categoría y destino** independientes y combinables con la búsqueda.
+- 🔗 **Filtros en la URL** (`useSearchParams`, `usePathname`, `router.replace`): los enlaces se pueden compartir y los inputs se prerrellenan al cargar.
+- ❤️ **Favoritos** compartidos entre páginas con `useState` en un `FavoritesProvider` (Context nativo de React) y pasados como props a las tarjetas.
+- 🧭 **Navbar** con enlace activo mediante `usePathname`.
+- 📄 **Título dinámico** del documento en el detalle con `useEffect`.
+- 📱 Diseño **responsive** (mobile-first).
+
+## 🧩 Arquitectura
+
+```
+src/
+├── app/            → rutas: /, /experiences, /experiences/[id], /favorites, /profile
+├── components/     → ExperienceCard, ExperienceGrid, SearchBar, FilterBar, Navbar, FavoriteButton…
+├── context/        → FavoritesProvider
+├── hooks/          → useFilters (filtros + URL), useFavorites
+├── lib/            → filterExperiences, getExperienceById, getDestinations
+├── data/           → experiences.ts (100 experiencias generadas con IA), user.ts
+└── types/          → Experience, Category, UserProfile
+```
+
+## 🤖 Dataset
+
+Las 100 experiencias de `src/data/experiences.ts` se generaron con un asistente de código con IA (GitHub Copilot): 20 por categoría y 51 países distintos.
