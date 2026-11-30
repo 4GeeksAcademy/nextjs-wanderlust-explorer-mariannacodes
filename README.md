@@ -28,15 +28,15 @@ Ejemplo de enlace compartible: `/experiences?search=vela&category=Adventure&dest
 Antes de construir los componentes, analicé estas interfaces reales de descubrimiento de experiencias:
 
 ### 1. Airbnb Experiences
-![Airbnb Experiences](docs/design-references/airbnb-experiences.png)
+### 1. Airbnb Experiences — https://www.airbnb.es/s/experiences ###
 - **Qué tomé:** tarjetas con imagen grande y bordes redondeados, icono de corazón sobre la foto, rating y precio en la parte inferior.
 
 ### 2. GetYourGuide
-![GetYourGuide](docs/design-references/getyourguide.png)
+### 2. GetYourGuide — https://www.getyourguide.es ###
 - **Qué tomé:** barra de búsqueda protagonista y filtros de categoría como botones tipo "chip".
 
 ### 3. Viator
-![Viator](docs/design-references/viator.png)
+### 3. Viator — https://www.viator.com ###
 - **Qué tomé:** combinación de búsqueda + filtros visibles sobre el grid de resultados y contador de resultados.
 
 ## 🛠️ Stack
