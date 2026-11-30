@@ -1,3 +1,5 @@
-const ProfilePage = () => <h1>Mi perfil</h1>;
+import ProfileCard from "@/components/ProfileCard";
+
+const ProfilePage = () => <ProfileCard />;
 
 export default ProfilePage;

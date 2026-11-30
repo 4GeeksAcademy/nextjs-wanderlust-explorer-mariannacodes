@@ -1,3 +1,5 @@
-const FavoritesPage = () => <h1>Mis favoritos</h1>;
+import FavoritesList from "@/components/FavoritesList";
+
+const FavoritesPage = () => <FavoritesList />;
 
 export default FavoritesPage;
