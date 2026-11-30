@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand: #0E7490;
+  --color-brand-light: #ECFEFF;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
